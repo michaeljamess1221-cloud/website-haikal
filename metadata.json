@@ -1,0 +1,6 @@
+{
+  "name": "TOKO SEPATU JAMES",
+  "description": "Website resmi Toko Sepatu James — pilihan sepatu modern, minimalis, dan nyaman dipakai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
